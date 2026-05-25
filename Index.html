@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Private Site</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .box {
+      padding: 25px;
+      border: 1px solid #333;
+      border-radius: 12px;
+      background: #1a1a1a;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    }
+
+    h1 {
+      color: #00ffcc;
+    }
+
+    p {
+      color: #aaa;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      background: #00ffcc;
+      color: black;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #00c9a3;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Private Local Site 🔒</h1>
+    <p>This is running on localhost only.</p>
+    <button onclick="alert('Hello! This is your private site 😎')">Click me</button>
+  </div>
+</body>
+</html>
